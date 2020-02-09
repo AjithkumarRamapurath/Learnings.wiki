@@ -1,4 +1,4 @@
-* ****Documentation Help for the application****
+****Documentation Help for the application****
 * **Preface**
 * OpenGL Utility Toolkit (GLUT) is used for developing this simple GUI application.
 * You need to install Visual studio for running the application.
